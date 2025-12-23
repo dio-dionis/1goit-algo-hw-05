@@ -1,0 +1,11 @@
+Enter a command: add
+Enter the argument for the command
+Enter a command: add Bob
+Enter the argument for the command
+Enter a command: add Jime 0501234356
+Contact added.
+Enter a command: phone
+Enter the argument for the command
+Enter a command: all
+Jime: 0501234356 
+Enter a command:
